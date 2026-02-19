@@ -8,77 +8,103 @@ export default function About() {
       <div className="container mx-auto px-4">
         <div className="grid lg:grid-cols-2 gap-16 items-start">
           {/* Image Side */}
-          <motion.div 
+          <motion.div
             initial={{ opacity: 0, x: -50 }}
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.8 }}
             className="relative"
           >
             <div className="aspect-[3/4] rounded-2xl overflow-hidden sticky top-32">
-              {/* unsplash photographer holding camera beach */}
-              <img 
-                src="https://pixabay.com/get/gf337c016a8ee23e765268642bc75f1eb91e5e7e42a68eccf2f3906409afd22b5eab4457d3409bcbf82886746c429891d0fbf4d5301dd7aad08440706300c6f12_1280.jpg" 
-                alt="Photographer"
+              <img
+                src="/Surf/IMG_4640.JPG"
+                alt="Alexander Fontaine"
                 className="w-full h-full object-cover"
               />
-              
-              {/* Decorative elements */}
               <div className="absolute -bottom-6 -right-6 w-24 h-24 bg-primary/20 rounded-full blur-2xl" />
               <div className="absolute -top-6 -left-6 w-32 h-32 bg-primary/10 rounded-full blur-3xl" />
             </div>
           </motion.div>
 
           {/* Content Side */}
-          <motion.div 
+          <motion.div
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.2 }}
             className="flex flex-col gap-8"
           >
             <div>
-              <h2 className="text-sm font-bold uppercase tracking-widest text-primary mb-2">About The Artist</h2>
+              <h2 className="text-sm font-bold uppercase tracking-widest text-primary mb-2">
+                À propos
+              </h2>
               <h1 className="text-4xl md:text-5xl font-display font-bold leading-tight">
-                Kainoa M.
+                Alexander Fontaine
               </h1>
             </div>
 
             <div className="prose prose-invert prose-lg text-muted-foreground">
               <p>
-                Born in Hawaii and now based in Bali, I've spent my life chasing the perfect wave—not just to ride it, but to capture its fleeting beauty.
+                Né à Grenoble, les pieds dans la neige avant même de savoir
+                marcher. Ici on nait avec des skis aux pieds, et moi ça n'a pas
+                raté — les premières années c'était les pistes, le froid et la
+                poudreuse. Mais un jour, quelqu'un m'a parlé de l'océan.
               </p>
               <p>
-                My journey into photography began when I realized that the feeling of being in the ocean was something I wanted to share with those who stayed on dry land. The play of light on the water's surface, the raw power of a breaking wave, and the serene moments in between sets are what drive my creative vision.
+                Tout a changé sur la Gold Coast en Australie, là où j'ai appris
+                à surfer pour la première fois. Les vagues, le soleil, la
+                culture du surf — c'était une autre vie. Alors quand l'occasion
+                s'est présentée de partir en Indonésie, je n'ai pas réfléchi
+                deux secondes. Ce qui devait être un surf trip s'est transformé
+                en quelque chose de bien plus grand.
               </p>
               <p>
-                I specialize in water photography, often swimming out into the impact zone with my housing to get the angles that tell the true story of the surf. Indonesia offers a canvas unlike any other, with its crystal clear waters, perfect reef breaks, and vibrant coastal culture.
+                Aujourd'hui j'essaie de capturer ces moments — les sessions
+                entre potes, la lumière du matin sur l'eau, les vagues parfaites
+                de l'archipel indonésien. Un ancien skieur grenoblois qui a
+                troqué la neige pour les tropiques, appareil photo à la main.
               </p>
             </div>
 
             <div className="grid grid-cols-2 gap-6 py-6 border-y border-border/50">
               <div>
-                <h3 className="font-bold text-foreground text-xl mb-1">10+</h3>
-                <p className="text-sm text-muted-foreground">Years Experience</p>
+                <h3 className="font-bold text-foreground text-xl mb-1">1 an</h3>
+                <p className="text-sm text-muted-foreground">D'expérience</p>
               </div>
               <div>
-                <h3 className="font-bold text-foreground text-xl mb-1">50+</h3>
-                <p className="text-sm text-muted-foreground">Magazine Features</p>
+                <h3 className="font-bold text-foreground text-xl mb-1">
+                  Billabong
+                </h3>
+                <p className="text-sm text-muted-foreground">Ambassadeur</p>
               </div>
               <div>
-                <h3 className="font-bold text-foreground text-xl mb-1">International</h3>
-                <p className="text-sm text-muted-foreground">Workshops Led</p>
+                <h3 className="font-bold text-foreground text-xl mb-1">
+                  Grenoble
+                </h3>
+                <p className="text-sm text-muted-foreground">
+                  Originaire des Alpes
+                </p>
               </div>
               <div>
-                <h3 className="font-bold text-foreground text-xl mb-1">Canon</h3>
-                <p className="text-sm text-muted-foreground">Ambassador</p>
+                <h3 className="font-bold text-foreground text-xl mb-1">
+                  Indonésie
+                </h3>
+                <p className="text-sm text-muted-foreground">Basé à Bali</p>
               </div>
             </div>
 
             <div className="flex gap-4">
               <Link href="/contact">
-                <Button size="lg" className="rounded-full px-8">Work With Me</Button>
+                <Button size="lg" className="rounded-full px-8">
+                  Travaillons ensemble
+                </Button>
               </Link>
               <Link href="/gallery">
-                <Button variant="outline" size="lg" className="rounded-full px-8">View Portfolio</Button>
+                <Button
+                  variant="outline"
+                  size="lg"
+                  className="rounded-full px-8"
+                >
+                  Voir le portfolio
+                </Button>
               </Link>
             </div>
           </motion.div>
