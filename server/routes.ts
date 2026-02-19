@@ -63,21 +63,21 @@ export async function registerRoutes(
   if (existingPhotos.length === 0) {
     const seedPhotos = [
       {
-        url: "/images/surf_1.jpg",
+        url: "Surf/IMG_4420.JPG",
         title: "Morning Glass",
         description: "Perfect morning conditions at Uluwatu.",
         location: "Uluwatu, Bali",
         category: "Surf"
       },
       {
-        url: "/images/surf_2.jpg",
+        url: "Surf/IMG_4423.JPG",
         title: "The Barrel",
         description: "Deep inside the green room.",
         location: "Mentawai Islands",
         category: "Action"
       },
       {
-        url: "/images/surf_3.jpg",
+        url: "Surf/IMG_4603.JPG",
         title: "Sunset Session",
         description: "Golden hour waves rolling in.",
         location: "Canggu, Bali",
