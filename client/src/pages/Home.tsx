@@ -114,7 +114,7 @@ export default function Home() {
             >
               {/* unsplash surfer paddling out sunset */}
               <img 
-                src="https://pixabay.com/get/g8269ecbb4620e5babf7ed9304e2432462dd714359617a81a506dba056975c8cff3efcd9e14308bda2e9d76f2b072112d9ac97dc625f2cc7bfac7e76d62abdc28_1280.jpg"
+                src="/Surf/IMG_4531.JPG"
                 alt="Philosophy"
                 className="absolute inset-0 w-full h-full object-cover hover:scale-105 transition-transform duration-700"
               />
